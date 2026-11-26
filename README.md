@@ -18,12 +18,6 @@
 
 \- 🔭 ASP.NET Core, Clean Architecture ve MSSQL ile kurumsal ve çok dilli projeler geliştiriyorum
 
-\- 🛞 Son proje: lastik bayileri için stok, sipariş ve şube yönetimi yapan bir B2B sistemi (API + Panel + Web)
-
-\- 🌐 SEO odaklı işletme siteleri: \[yatcamiservisi.com](https://yatcamiservisi.com), \[sogutcam.com](https://sogutcam.com)
-
-\- 🌱 Şu an öğreniyorum: Angular, TypeScript, Docker
-
 \- 📫 İletişim: \[burakozerdev.com](https://burakozerdev.com)
 
 
